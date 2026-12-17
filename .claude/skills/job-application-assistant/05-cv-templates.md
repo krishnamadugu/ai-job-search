@@ -93,7 +93,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Balakrishna Musalimadugu - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -103,16 +103,16 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Balakrishna}{Musalimadugu}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
+\address{Hyderabad, India}{}{}
+\phone[mobile]{+91 7997178899}
+\email{krishnamusalimadugu@gmail.com}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
 % No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[YOUR_LINKEDIN_URL]}{\nolinkurl{[YOUR_LINKEDIN_URL]}}\\\href{[YOUR_GITHUB_URL]}{\nolinkurl{[YOUR_GITHUB_URL]}}\end{tabular}}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://www.linkedin.com/in/krishnamadugu/}{\nolinkurl{https://www.linkedin.com/in/krishnamadugu/}}\\\href{https://github.com/krishnamadugu}{\nolinkurl{https://github.com/krishnamadugu}}\end{tabular}}
 
 \begin{document}
 \makecvtitle
@@ -174,11 +174,11 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Flutter Developer roles:**
+> Flutter developer with 3.5+ years of experience delivering Android, iOS, and web apps. Built real-time fantasy sports features with gRPC and Protobuf, reducing live-score payload size by about 40%.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Mobile Engineer roles:**
+> Mobile engineer experienced in Flutter, Dart, app architecture, and production integrations. Shipped more than ten apps across sports, music, education, and booking, with measured improvements in performance and user experience.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

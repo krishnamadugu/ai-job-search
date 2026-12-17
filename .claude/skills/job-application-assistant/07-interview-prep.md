@@ -111,3 +111,20 @@ When the user asks for interview practice:
 5. End with a tough question or curveball
 6. After each answer, give brief feedback: what worked, what to sharpen
 7. Suggest which STAR example would work best for each question
+
+## STAR Candidates (Complete with the candidate before interview use)
+
+### Runtiva live-score payload reduction
+**Source:** Resume — BigTapp Analytics
+**What happened:** Used gRPC and Protobuf for live-score sync; resume reports about 40% smaller payloads.
+**S/T/A/R stub:** Confirm baseline, individual ownership, technical decisions, measurement method, and impact.
+
+### Music app buffering reduction
+**Source:** Resume — Independent Music Platform
+**What happened:** Used Dart isolates in audio modules; resume reports 35% less buffering.
+**S/T/A/R stub:** Confirm profiling method, root cause, implementation, and measurement.
+
+### Colourmoon startup improvement
+**Source:** Resume — Colourmoon Technologies
+**What happened:** Integrated services and improved startup time by 25%.
+**S/T/A/R stub:** Confirm which app, initial performance, specific changes, and measurement.

@@ -121,3 +121,6 @@ company_research/*.json
 
 # Brainstorm mockups (superpowers visual companion) - never ship
 .superpowers/
+
+# Local scheduled-search output
+job_scraper/daily_search.log

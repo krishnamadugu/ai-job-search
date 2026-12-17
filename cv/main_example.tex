@@ -1,4 +1,4 @@
-%% Example CV - [YOUR_NAME]
+%% Example CV - Balakrishna Musalimadugu
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
@@ -67,7 +67,7 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Balakrishna Musalimadugu - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -77,144 +77,47 @@
 \usepackage{import}
 
 % personal data
-\name{[First]}{[Last]}
+\name{Balakrishna}{Musalimadugu}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
+\address{Hyderabad, India}{}{}
+\phone[mobile]{+91 7997178899}
+\email{krishnamusalimadugu@gmail.com}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
 % No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[https://linkedin.com/in/your-profile]}{\nolinkurl{[https://linkedin.com/in/your-profile]}}\\\href{[https://github.com/your-username]}{\nolinkurl{[https://github.com/your-username]}}\end{tabular}}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://www.linkedin.com/in/krishnamadugu/}{\nolinkurl{https://www.linkedin.com/in/krishnamadugu/}}\\\href{https://github.com/krishnamadugu}{\nolinkurl{https://github.com/krishnamadugu}}\end{tabular}}
 
 \begin{document}
-
 \makecvtitle
-
-% ============================================================
-%     PROFILE STATEMENT
-% ============================================================
-
-\vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
-
-% ============================================================
-%     CORE COMPETENCIES
-% ============================================================
-
+\section{Profile}
+\small{Flutter and mobile developer with 3.5+ years of experience shipping Android, iOS, and web apps across sports, music, education, and booking. Experienced in Flutter, Dart, BLoC, GetX, REST APIs, gRPC, Protobuf, and Firebase.}
 \section{Core Competencies}
-\vspace{1pt}
 \begin{itemize}
-
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
-
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
-
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
-
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
-
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
-
+\item Flutter, Dart, Flutter Web, BLoC, GetX, Clean Architecture, MVVM
+\item REST APIs, gRPC, Protobuf, WebSockets, Firebase, GCP
+\item Payment and platform integrations: Razorpay, Stripe, Google Maps, Agora, Cloudinary
+\item Git, CI/CD, unit testing; Java, Python, SQL
 \end{itemize}
-
-% ============================================================
-%     PROFESSIONAL EXPERIENCE
-% ============================================================
-
 \section{Professional Experience}
-\vspace{3pt}
 \begin{itemize}
-
-% --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
-\begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
-\end{itemize}}}
-
-\vspace{3pt}
-
-% --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
-\begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-\end{itemize}}}
-
-\vspace{3pt}
-
-% --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
-\begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-\end{itemize}}}
-
+\item{\cventry{Jan 2026--Present}{Software Engineer (Flutter / Mobile)}{BigTapp Analytics}{Hyderabad, India}{}{\begin{itemize}\item Architected Runtiva modules across five sports leagues and 3+ contest formats.\item Used gRPC and Protobuf for live scores, reducing payload size by about 40\%.\end{itemize}}}
+\item{\cventry{May--Nov 2025}{Front-End / Mobile Developer}{Independent Music Platform}{Hyderabad, India}{}{\begin{itemize}\item Shipped an app rated 4.8 stars with 1,000+ organic downloads.\item Used Dart isolates in audio modules, reducing buffering by 35\%.\item Refactored legacy UI and state modules into Clean Architecture.\end{itemize}}}
+\item{\cventry{Feb 2024--Apr 2025}{Flutter Developer}{Colourmoon Technologies}{Visakhapatnam, India}{}{\begin{itemize}\item Delivered 5+ apps across social, booking, and agricultural domains.\item Integrated Firebase, Google Maps, and payments; improved startup time by 25\%.\end{itemize}}}
+\item{\cventry{Mar 2023--Jan 2024}{Flutter Developer}{DigiMantra Labs}{Mohali, India}{}{\begin{itemize}\item Built Flutter features with Dart and REST APIs alongside backend and QA teams.\end{itemize}}}
 \end{itemize}
-
-% ============================================================
-%     EDUCATION
-% ============================================================
-
+\section{Selected Projects}
+\begin{itemize}
+\item \textbf{Runtiva:} Fantasy contests, live scoring, deep links, and local caching across NFL, NBA, MLB, NHL, and Cricket.
+\item \textbf{Involvvely:} Tutoring platform for 650+ active users with booking, chat, Stripe billing, and Flutter Web; resume reports 18\% user growth.
+\item \textbf{FreshUp:} Android booking app with location discovery, REST workflows, and push notifications.
+\end{itemize}
 \section{Education}
-\vspace{1pt}
 \begin{itemize}
-
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
-
-\vspace{3pt}
-
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
-}}
-
+\item{\cventry{Jun 2019--Jul 2023}{Bachelor of Technology in Computer Science Engineering}{Lovely Professional University}{Punjab, India}{}{}}
 \end{itemize}
-
-% ============================================================
-%     LANGUAGES
-% ============================================================
-
 \section{Languages}
-\vspace{1pt}
-\begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
-\end{itemize}
-
-% ============================================================
-%     REFERENCES
-% ============================================================
-
+\begin{itemize}\item English (professional), Hindi (native), Telugu (native).\end{itemize}
 \section{References}
-\vspace{1pt}
-\begin{itemize}
-\item{Available upon request.}
-\end{itemize}
-
+\begin{itemize}\item Available upon request.\end{itemize}
 \end{document}

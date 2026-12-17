@@ -1,10 +1,9 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Balakrishna Musalimadugu
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+<!-- Profile populated from the resume in documents/cv/ and the user's stated preferences. -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Balakrishna Musalimadugu, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,21 +15,23 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Balakrishna Musalimadugu
+- **Location:** Hyderabad, India (Hyderabad, Bengaluru, and remote; remote roles abroad require sponsorship)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | English | Professional |
+  | Hindi | Native |
+  | Telugu | Native |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **CV language:** English <!-- English unless your market expects otherwise; /setup asks -->
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Employed at BigTapp Analytics
+- **LinkedIn headline:** "Flutter & Mobile Application Developer | Cross-Platform Software Engineer"
 
 ### Work authorization
 <!-- One entry per country you apply in, always naming the country, entries separated by "; ".
@@ -38,62 +39,67 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
 for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
 Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** India: authorized to work, no sponsorship needed; other countries: requires employer visa sponsorship (confirm country eligibility before applying)
 
 ### Education
 <!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Bachelor of Technology in Computer Science Engineering** (2019-2023) - Lovely Professional University
 
 ### Professional Experience
 <!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Software Engineer (Flutter / Mobile)** (January 2026 - present) - **BigTapp Analytics** (Hyderabad, India)
+  - Architected core Runtiva fantasy sports modules
+  - Built live score sync using gRPC and Protocol Buffers
+  - Reduced live score payload size by about 40%
+- **Front-End / Mobile Developer** (May 2025 - November 2025) - **Independent Music Platform** (Hyderabad, India)
+  - Shipped a cross-platform music app rated 4.8 stars with 1,000+ organic downloads
+  - Reduced audio buffering by 35% using Dart isolates
+- **Flutter Developer** (February 2024 - April 2025) - **Colourmoon Technologies** (Visakhapatnam, India)
+  - Delivered 5+ Flutter apps across social, booking, and agriculture
+  - Improved startup time by 25%
+- **Flutter Developer** (March 2023 - January 2024) - **DigiMantra Labs** (Mohali, India)
+  - Built mobile features with Flutter, Dart, and REST APIs
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Flutter, Dart, BLoC, GetX, mobile app development
+- **Secondary:** Java, Python, SQL, Flutter Web, Firebase, REST APIs, gRPC, Protobuf, WebSockets
+- **Domain:** Cross-platform mobile apps, live sports, media streaming, booking, edtech
+- **Software:** Git, CI/CD, GCP, Razorpay, Stripe, Google Maps, Agora, Cloudinary
 
 ### Certifications
 <!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- None listed in source resume.
 
 ### Publications
 <!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None listed in source resume.
 
 ### Awards
 <!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- None listed in source resume.
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- Behavioral preferences not yet collected.
+- **Strengths:** Flutter delivery and performance improvements evidenced by resume
+- **Growth areas:** Not yet discussed
+- **Thrives in:** Not yet discussed
 
 ### What Excites You
 <!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Flutter and mobile engineering
+- Product performance and quality
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Mobile products: Any employer hiring Flutter engineers
+- Cross-platform apps: Any employer hiring Flutter engineers
 
 ### Deal-breakers
 <!-- Hard constraints on job search. Language requirements are handled separately and
 automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Compensation at or below current ₹10 LPA, when comparable salary is disclosed
+- Overseas role explicitly refusing visa sponsorship
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
@@ -107,6 +113,7 @@ automatically from your Languages table above - don't duplicate them here. -->
 3. If good fit: create targeted CV (`cv/main_<company>_<role>.tex`) and cover letter (`cover_letters/cover_<company>_<role>.tex`)
 4. **Verify both documents** (see Verification Checklist below)
 5. Prepare interview talking points based on the role requirements and your strengths
+6. For portal applications, present the exact role, final documents, and form answers to the user. Submit only after the user explicitly approves that individual application. Record the outcome after submission.
 
 **Important:** When mentioning agentic coding or AI tooling in CVs/cover letters, explicitly reference **Claude Code** by name.
 
